@@ -9,7 +9,7 @@ export const profile = {
   summary:
     "I am an Information Technology student who enjoys building small, useful web applications. I like turning a clear problem into clean, working software, and I am currently focused on front-end development with React.",
   photo: "images/Janiola(1).jpg", // your picture
-  resume: "Janiola_Resume.pdf",        // file in /public
+  resume: "Resume.pdf",        // file in /public
 };
 
 // ----- SKILLS (grouped; each group becomes a tab) -----
