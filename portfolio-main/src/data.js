@@ -1,18 +1,16 @@
 // ===== PORTFOLIO CONTENT =====
-// Edit only this file to change your text, links and pictures.
-// Image paths point to the /public/images folder.
 
 // ----- HERO + ABOUT -----
 export const profile = {
   name: "Claui H. Janiola",
   title: "IT Student and Aspiring Web Developer",
   summary:
-    "I am an Information Technology student who enjoys building small, useful web applications. I like turning a clear problem into clean, working software, and I am currently focused on front-end development with React.",
-  photo: "images/Janiola(1).jpg", // your picture
-  resume: "Resume.pdf",        // file in /public
+    "I am an Information Technology student and aspiring web developer passionate about building practical, user-focused applications. While my primary focus is modern front-end development with React, I also have hands-on experience creating full-stack web interfaces, Java desktop tools, and cloud-connected Android apps. I enjoy translating real-world problems into clean, reliable software.",
+  photo: "images/Janiola(1).jpg", 
+  resume: "Resume.pdf",        
 };
 
-// ----- SKILLS (grouped; each group becomes a tab) -----
+// ----- SKILLS  -----
 export const skills = [
   { group: "Languages", items: ["JavaScript", "HTML", "CSS", "Python", "SQL", "Java", "C++", "Kotlin"] },
   { group: "Frameworks", items: ["React", "Node.js", "Bootstrap"] },
@@ -20,8 +18,8 @@ export const skills = [
   { group: "Databases", items: ["MySQL", "SQLite", "Firebase"] },
 ];
 
-// ----- PROJECTS (at least 3 required) -----
-// image = screenshot / visual preview of the project
+// ----- PROJECTS -----
+
 export const projects = [
   {
     title: "EduTrack Android Application System",

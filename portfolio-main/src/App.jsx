@@ -1,20 +1,15 @@
 import { useState } from "react";
 import { profile, skills, projects, contacts } from "./data.js";
 
-// Names shown in the top navigation (each matches a section id)
+
 const sections = ["About", "Skills", "Projects", "Contact"];
 
 /* ==========================================================
    COMPONENT: Picture
-   1. Shows the image file if it exists.
-   2. If the file is missing, shows a clickable placeholder
-      where you can pick a picture from your computer.
-      (A picked picture lasts until you refresh the page;
-      to keep it, save the file in public/images.)
    ========================================================== */
 function Picture({ src, alt, className }) {
-  const [failed, setFailed] = useState(false); // true when the file can't load
-  const [local, setLocal] = useState(null);    // picture chosen in the UI
+  const [failed, setFailed] = useState(false); 
+  const [local, setLocal] = useState(null);    
 
   // Runs when you choose a file in the placeholder
   function handleFile(e) {
@@ -40,7 +35,6 @@ function Picture({ src, alt, className }) {
 
 /* ==========================================================
    COMPONENT: Section
-   Reusable wrapper: a titled block with an id for navigation.
    ========================================================== */
 function Section({ id, title, children }) {
   return (
@@ -53,7 +47,6 @@ function Section({ id, title, children }) {
 
 /* ==========================================================
    COMPONENT: ProjectRow
-   One project: preview picture, text, tech used, and links.
    ========================================================== */
 function ProjectRow({ project }) {
   return (
@@ -88,7 +81,6 @@ function ProjectRow({ project }) {
 
 /* ==========================================================
    MAIN COMPONENT: App
-   Builds the whole page from the data in data.js
    ========================================================== */
 export default function App() {
   // STATE: which skill tab is selected
